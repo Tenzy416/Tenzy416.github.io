@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="神秘占卜閣 — 探索你的命運，揭開今日運勢！" />
+  <title>神秘占卜閣 ✨</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- 星空 Canvas 背景 -->
+  <canvas id="starCanvas"></canvas>
+
+  <div class="container">
+
+    <!-- 標題區 -->
+    <header class="site-header">
+      <div class="orb-wrapper">
+        <div class="orb">🔮</div>
+      </div>
+      <h1>神秘占卜閣</h1>
+      <p class="subtitle">輸入你的名字，揭開命運的面紗</p>
+    </header>
+
+    <!-- 輸入區 -->
+    <section class="input-section" id="inputSection">
+      <input
+        type="text"
+        id="nameInput"
+        class="name-input"
+        placeholder="請輸入你的名字…"
+        maxlength="20"
+        autocomplete="off"
+      />
+      <button class="btn-divination" id="divineBtn">✨ 開始占卜</button>
+    </section>
+
+    <!-- 占卜動畫區（占卜中顯示） -->
+    <section class="divining-section hidden" id="diviningSection">
+      <div class="crystal-ball-anim">🔮</div>
+      <p class="divining-text">命運之輪正在轉動…</p>
+    </section>
+
+    <!-- 結果區 -->
+    <section class="result-section hidden" id="resultSection">
+      <div class="result-card" id="resultCard">
+
+        <!-- 運勢類型名稱 -->
+        <div class="result-badge" id="resultBadge"></div>
+        <h2 class="result-title" id="resultTitle"></h2>
+
+        <!-- 各面向分析 -->
+        <div class="aspects-grid" id="aspectsGrid"></div>
+
+        <!-- 結語 -->
+        <div class="result-quote" id="resultQuote"></div>
+
+      </div>
+
+      <!-- 再占卜按鈕 -->
+      <button class="btn-again" id="againBtn">🔄 再占卜一次</button>
+    </section>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
